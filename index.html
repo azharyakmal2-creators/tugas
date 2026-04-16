@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikroplastik dalam Air Minum - Deteksi & Pencegahan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Halaman Landing -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Mikroplastik<br><span class="highlight">dalam Air Minum</span></h1>
+                <p>Temukan kadar mikroplastik dalam air minum Anda dengan teknologi deteksi canggih</p>
+                <button class="cta-btn" id="enterBtn">
+    <span>Masuk ke Deteksi</span>
+    <svg class="arrow" viewBox="0 0 24 24" fill="none">
+        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+                    <span>Masuk ke Deteksi</span>
+                    <svg class="arrow" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1558618047-3c8c76bbb17b?w=500" alt="Air Minum Bersih">
+            </div>
+        </div>
+    </section>
+
+    <!-- Halaman Input Data -->
+    <section class="input-section hidden" id="inputSection">
+        <div class="container">
+            <div class="back-btn" onclick="goBack()">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Kembali
+            </div>
+            
+            <div class="input-content">
+                <h2>Input Data Sampel Air</h2>
+                <p>Masukkan parameter air minum Anda untuk analisis kadar mikroplastik</p>
+                
+                <form id="waterForm">
+                    <div class="form-group">
+                        <label for="volume">Volume Sampel (ml)</label>
+                        <input type="number" id="volume" min="1" max="10000" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="turbidity">Kekeruhan (NTU)</label>
+                        <input type="number" id="turbidity" min="0" max="100" step="0.1" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="ph">pH Air</label>
+                        <input type="number" id="ph" min="0" max="14" step="0.1" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="temperature">Suhu (°C)</label>
+                        <input type="number" id="temperature" min="0" max="100" step="0.1" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Lokasi Sampel</label>
+                        <input type="text" id="location" placeholder="Contoh: Jakarta Selatan" required>
+                    </div>
+                    
+                    <button type="submit" class="analyze-btn">
+                        <span>Analisis Kadar Mikroplastik</span>
+                        <div class="loader hidden"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hasil Analisis -->
+    <section class="result-section hidden" id="resultSection">
+        <div class="container">
+            <div class="back-btn" onclick="goBack()">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Kembali
+            </div>
+            
+            <div class="result-content">
+                <h2>Hasil Analisis</h2>
+                <div class="result-card" id="resultCard">
+                    <!-- Hasil akan muncul di sini -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
